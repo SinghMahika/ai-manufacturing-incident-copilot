@@ -1,0 +1,6 @@
+id,machine_id,description,resolution
+1,M101,Temperature spikes every 15 minutes,Replaced faulty sensor
+2,M102,Unexpected motor vibration,Bearing replacement
+3,M103,Pressure fluctuations,Cleaned clogged valve
+4,M104,Frequent overheating,Cooling fan replacement
+5,M105,Power interruptions,Tightened loose wiring
